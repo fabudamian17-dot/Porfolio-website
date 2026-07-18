@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Damian aka Damilo's Portfolio</title>
+    <link rel="stylesheet" href="../Styles/Index.css">
+</head>
+<body>
+    <header class="hero" id="home">
+        <nav class="navbar">
+            <a class="logo" href="#home">FDA</a>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="intro-label">Frontend BEginneer</p>
+                <h1>I’m Fabu Damian Asonyu</h1>
+                <p>I am a software engineering student passionate about creating modern, responsive websites with clean design and user-friendly interfaces.</p>
+                <div class="hero-buttons">
+                    <a class="btn primary" href="#">Download CV</a>
+                    <a class="btn secondary" href="#contact">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="../Assets/Images/IMG_20250809_075136_193.jpg" alt="Portrait of Fabu Damian">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-card" id="about">
+            <h2>About Me</h2>
+            <p>I am a student at the Catholic University of Cameroon (CATUC), Bamenda, studying Software Engineering. My goal is to become a skilled web developer who builds practical and attractive digital solutions. I enjoy learning new technologies, solving problems, and working on creative projects.</p>
+            <div class="about-details">
+                <div>
+                    <h3>School</h3>
+                    <p>Catholic University of Cameroon (CATUC), Bamenda</p>
+                </div>
+                <div>
+                    <h3>Course</h3>
+                    <p>Software Engineering HND Year One</p>
+                </div>
+                <div>
+                    <h3>Interests</h3>
+                    <p>Football, music, movies, and technology</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <h2>Skills</h2>
+            <div class="skills-list">
+                <article class="skill-card">
+                    <h3>HTML</h3>
+                    <p>Structure clear and accessible web pages.</p>
+                </article>
+                <article class="skill-card">
+                    <h3>CSS</h3>
+                    <p>Create attractive layouts and visual styles.</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Flexbox</h3>
+                    <p>Build responsive and aligned page sections.</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Git</h3>
+                    <p>Track and manage code changes efficiently.</p>
+                </article>
+                <article class="skill-card">
+                    <h3>GitHub</h3>
+                    <p>Share projects and collaborate online.</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Figma</h3>
+                    <p>Design simple and clean UI mockups.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-image one">
+                        <img src="../Assets/Images/Restaurant_landingpage.png" alt="Restaurant landing page">
+                    </div>
+                    <h3>Profile Card</h3>
+                    <p>A simple personal profile layout designed with HTML and CSS.</p>
+                    <a class="btn primary" href="#">View Project</a>
+                </article>
+                <article class="project-card">
+                    <div class="project-image two">
+                        <img src="../Assets/Images/Responsive_webpage.png" alt="Responsive web page">
+                    </div>
+                    <h3>Restaurant Landing Page</h3>
+                    <p>A modern landing page with attractive sections and responsive design.</p>
+                    <a class="btn primary" href="#">View Project</a>
+                </article>
+                <article class="project-card">
+                    <div class="project-image three">
+                        <img src="../Assets/Images/Responsive_webpage.png" alt="">
+                    </div>
+                    <h3>Responsive Web Page</h3>
+                    <p>A flexible website layout built using Flexbox for desktop and mobile.</p>
+                    <a class="btn primary" href="#">View Project</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="contact-card">
+                <div>
+                    <h2>Contact Me</h2>
+                    <p>Feel free to connect with me for collaboration or opportunities.</p>
+                </div>
+                <ul class="contact-list">
+                    <li><strong>Email:</strong> <a href="mailto:fabudamian17@gmail.com">fabudamian17@gmail.com</a></li>
+                    <li><strong>Phone:</strong> <a href="tel:+237681512696">+237 681 512 696</a></li>
+                    <li><strong>GitHub:</strong> <a href="https://github.com/" target="_blank" rel="noopener">yourusername</a></li>
+                    <li><strong>LinkedIn:</strong> <a href="https://linkedin.com" target="_blank" rel="noopener">linkedin.com/in/yourname</a></li>
+                </ul>
+            </div>
+        </section>
+        <section class="register">
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© <span id="year"></span> Fabu Damian. All rights reserved.</p>
+        <p>Built with HTML, CSS, and Flexbox.</p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
